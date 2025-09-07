@@ -1,0 +1,20 @@
+ @import "tailwindcss/index.css";
+
+/* Globalne promenljive i stilovi */
+:root {
+  --brand: #4f46e5; /* primer primarne boje */
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  /* Koristimo obična CSS svojstva, ne @apply, da izbegnemo resolver subpath probleme */
+  background-color: white;
+  color: #111827; /* približno text-gray-900 */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}

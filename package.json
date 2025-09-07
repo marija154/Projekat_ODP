@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "mysql2": "^3.14.4",
+    "process": "^0.11.10"
+  },
+  "devDependencies": {
+    "@types/babel__generator": "^7.27.0",
+    "@types/node": "^24.3.0"
+  }
+}
